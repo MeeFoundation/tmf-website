@@ -1,12 +1,12 @@
 ---
-import TellipodLayout from '@layouts/TellipodLayout.astro';
-import PageNav from '@components/tellipod/PageNav.astro';
-import CtaCard from '@components/tellipod/CtaCard.astro';
-import {discord} from '../../tellipod';
-import wash from '@assets/tellipod/words-glow-wash.svg';
-import warm from '@assets/tellipod/words-glow-warm.svg';
-import divider from '@assets/tellipod/words-divider.svg';
-import Icon from '@components/tellipod/Icon.astro';
+import ElepodLayout from '@layouts/ElepodLayout.astro';
+import PageNav from '@components/elepod/PageNav.astro';
+import CtaCard from '@components/elepod/CtaCard.astro';
+import {discord} from '../../elepod';
+import wash from '@assets/elepod/words-glow-wash.svg';
+import warm from '@assets/elepod/words-glow-warm.svg';
+import divider from '@assets/elepod/words-divider.svg';
+import Icon from '@components/elepod/Icon.astro';
 
 const terms = [
   {
@@ -52,16 +52,16 @@ const terms = [
     example: 'For example: ask "When was Ginger\'s last dose?" and Telli finds it in the pod.',
   },
 ];
-import {themed} from '../../tellipod-theme';
+import {themed} from '../../elepod-theme';
 ---
 
-<TellipodLayout title="Words we use · Tellipod">
+<ElepodLayout title="Words we use · Elepod">
   <PageNav current="words" />
 
   <section class="tp-container tp-intro">
     <h1 class="tp-intro__title tp-rise" style="--tp-delay: 0.05s">Words we use</h1>
     <p class="tp-intro__lead tp-rise" style="--tp-delay: 0.1s">
-      Tellipod has a few words of its own. Here's what each one means, in plain language.
+      Elepod has a few words of its own. Here's what each one means, in plain language.
     </p>
   </section>
 
@@ -103,7 +103,7 @@ import {themed} from '../../tellipod-theme';
       </div>
     </CtaCard>
   </section>
-</TellipodLayout>
+</ElepodLayout>
 
 <style>
   .terms {

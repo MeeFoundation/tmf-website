@@ -1,11 +1,11 @@
 ---
-import TellipodLayout from '@layouts/TellipodLayout.astro';
-import PageNav from '@components/tellipod/PageNav.astro';
-import CtaCard from '@components/tellipod/CtaCard.astro';
-import {discord, githubLink, tellipodPage} from '../../tellipod';
-import wash from '@assets/tellipod/roadmap-glow-wash.svg';
-import warm from '@assets/tellipod/roadmap-glow-warm.svg';
-import Icon from '@components/tellipod/Icon.astro';
+import ElepodLayout from '@layouts/ElepodLayout.astro';
+import PageNav from '@components/elepod/PageNav.astro';
+import CtaCard from '@components/elepod/CtaCard.astro';
+import {discord, githubLink, elepodPage} from '../../elepod';
+import wash from '@assets/elepod/roadmap-glow-wash.svg';
+import warm from '@assets/elepod/roadmap-glow-warm.svg';
+import Icon from '@components/elepod/Icon.astro';
 
 type Row =
   | {kind: 'info'; label: string; value: string; by?: string}
@@ -87,7 +87,7 @@ const principles = [
 ];
 ---
 
-<TellipodLayout title="What we're building · Tellipod">
+<ElepodLayout title="What we're building · Elepod">
   <PageNav current="building" />
 
   <section class="tp-container tp-intro">
@@ -95,7 +95,7 @@ const principles = [
       A private space for each part of your life
     </h1>
     <p class="tp-intro__lead tp-rise" style="--tp-delay: 0.1s">
-      Whether you're caring for an aging parent, looking after a friend's pet, organizing an event, or dealing with your bank, the Tellipod app gives each one its own private space, called a pod. A pod holds what its members need to know and, when it's shared with people, a group chat to talk it through. Pods also hold your own personal information (addresses, ID documents, cards, health records), so you can share exactly what each pod needs. You decide what you put in each pod and, in the pods you create, who belongs: the people in your life, an organization you deal with, or just you. Anyone you invite, you can remove.
+      Whether you're caring for an aging parent, looking after a friend's pet, organizing an event, or dealing with your bank, the Elepod app gives each one its own private space, called a pod. A pod holds what its members need to know and, when it's shared with people, a group chat to talk it through. Pods also hold your own personal information (addresses, ID documents, cards, health records), so you can share exactly what each pod needs. You decide what you put in each pod and, in the pods you create, who belongs: the people in your life, an organization you deal with, or just you. Anyone you invite, you can remove.
     </p>
   </section>
 
@@ -170,7 +170,7 @@ const principles = [
         ))
       }
     </ul>
-    <a class="principles__more" href={tellipodPage('words')}>
+    <a class="principles__more" href={elepodPage('words')}>
       <span class="principles__more-label">What do these words mean?</span>
     </a>
   </section>
@@ -194,7 +194,7 @@ const principles = [
       </div>
     </CtaCard>
   </section>
-</TellipodLayout>
+</ElepodLayout>
 
 <style>
   .building__title {

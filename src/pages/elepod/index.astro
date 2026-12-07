@@ -1,16 +1,16 @@
 ---
-import TellipodLayout from '@layouts/TellipodLayout.astro';
-import {BETA_URL, tellipodPages} from '../../tellipod';
-import logo from '@assets/tellipod/tellipod-logo.svg';
-import glow from '@assets/tellipod/landing-glow.svg';
-import dot from '@assets/tellipod/dot-gray.svg';
-import divider from '@assets/tellipod/landing-divider.svg';
-import Icon from '@components/tellipod/Icon.astro';
-import SplitText from '@components/tellipod/SplitText.astro';
-import {themed} from '../../tellipod-theme';
+import ElepodLayout from '@layouts/ElepodLayout.astro';
+import {BETA_URL, elepodPages} from '../../elepod';
+import logo from '@assets/elepod/elepod-logo.svg';
+import glow from '@assets/elepod/landing-glow.svg';
+import dot from '@assets/elepod/dot-gray.svg';
+import divider from '@assets/elepod/landing-divider.svg';
+import Icon from '@components/elepod/Icon.astro';
+import SplitText from '@components/elepod/SplitText.astro';
+import {themed} from '../../elepod-theme';
 ---
 
-<TellipodLayout title="Tellipod: a letter from the people building it" background="cream">
+<ElepodLayout title="Elepod: a letter from the people building it" background="cream">
   <section class="letter">
     <img
       class="letter__glow tp-seq"
@@ -20,7 +20,7 @@ import {themed} from '../../tellipod-theme';
       height={glow.height}
       alt=""
     />
-    <h1 class="letter__title">A letter from the people building Tellipod</h1>
+    <h1 class="letter__title">A letter from the people building Elepod</h1>
 
     <div class="tp-stack tp-stack--letter letter__stack">
       <article
@@ -28,7 +28,7 @@ import {themed} from '../../tellipod-theme';
         style="--at: 0.1s; --fade: 0.6s; --move: 0.9s; --y: 56px; --rot: 0.026rad; --sx: 0.97; --sy: 0.97"
       >
         <header class="letter__head tp-seq" style="--at: 0.8s; --fade: 0.5s; --y: 12px">
-          <img {...themed(logo)} width={logo.width} height={logo.height} alt="Tellipod" />
+          <img {...themed(logo)} width={logo.width} height={logo.height} alt="Elepod" />
           <div class="letter__meta tp-seq" style="--at: 1s; --fade: 0.4s">
             <time class="tp-seq" datetime="2026-10" style="--at: 1s; --fade: 0.4s; --y: 6px">October 2026</time>
             <span class="letter__badge">
@@ -54,11 +54,11 @@ import {themed} from '../../tellipod-theme';
         </div>
 
         <p class="letter__sign">
-          <SplitText text="— The Tellipod team" start={3050} step={60.5} dur={93} />
+          <SplitText text="— The Elepod team" start={3050} step={60.5} dur={93} />
         </p>
 
         <p class="letter__ps tp-seq" style="--at: 3.75s; --fade: 0.5s; --y: 20px">
-          P.S. Tellipod is free and open source, so anyone can check that it works
+          P.S. Elepod is free and open source, so anyone can check that it works
           the way we say it does.
         </p>
 
@@ -72,9 +72,9 @@ import {themed} from '../../tellipod-theme';
             alt=""
           />
           <div class="letter__next">
-            <nav class="letter__pages" aria-label="Tellipod">
+            <nav class="letter__pages" aria-label="Elepod">
               {
-                tellipodPages.map((page, i) => (
+                elepodPages.map((page, i) => (
                   <>
                     {i > 0 && (
                       <span class="letter__sep" aria-hidden="true">
@@ -109,7 +109,7 @@ import {themed} from '../../tellipod-theme';
       </article>
     </div>
   </section>
-</TellipodLayout>
+</ElepodLayout>
 
 <style>
   .letter {
