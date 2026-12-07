@@ -1,17 +1,17 @@
 ---
-import TellipodLayout from '@layouts/TellipodLayout.astro';
-import PageNav from '@components/tellipod/PageNav.astro';
-import CtaCard from '@components/tellipod/CtaCard.astro';
-import {discord, githubLink} from '../../tellipod';
-import wash from '@assets/tellipod/roadmap-glow-wash.svg';
-import warm from '@assets/tellipod/roadmap-glow-warm.svg';
-import progress from '@assets/tellipod/timeline-progress.svg';
-import planned from '@assets/tellipod/timeline-planned.svg';
-import milestoneCheck from '@assets/tellipod/milestone-check.svg';
-import milestoneCurrent from '@assets/tellipod/milestone-current.svg';
-import dotSuccess from '@assets/tellipod/dot-success.svg';
-import dotBrand from '@assets/tellipod/dot-brand.svg';
-import Icon from '@components/tellipod/Icon.astro';
+import ElepodLayout from '@layouts/ElepodLayout.astro';
+import PageNav from '@components/elepod/PageNav.astro';
+import CtaCard from '@components/elepod/CtaCard.astro';
+import {discord, githubLink} from '../../elepod';
+import wash from '@assets/elepod/roadmap-glow-wash.svg';
+import warm from '@assets/elepod/roadmap-glow-warm.svg';
+import progress from '@assets/elepod/timeline-progress.svg';
+import planned from '@assets/elepod/timeline-planned.svg';
+import milestoneCheck from '@assets/elepod/milestone-check.svg';
+import milestoneCurrent from '@assets/elepod/milestone-current.svg';
+import dotSuccess from '@assets/elepod/dot-success.svg';
+import dotBrand from '@assets/elepod/dot-brand.svg';
+import Icon from '@components/elepod/Icon.astro';
 
 type Status = 'done' | 'current' | 'next' | 'later';
 
@@ -53,10 +53,10 @@ const phases: {
 ];
 
 const itemIcon = {done: 'check2-circle', current: 'circle', next: 'circle', later: 'circle'};
-import {themed} from '../../tellipod-theme';
+import {themed} from '../../elepod-theme';
 ---
 
-<TellipodLayout title="Roadmap · Tellipod">
+<ElepodLayout title="Roadmap · Elepod">
   <PageNav current="roadmap" />
 
   <section class="tp-container tp-intro">
@@ -132,7 +132,7 @@ import {themed} from '../../tellipod-theme';
       </div>
     </CtaCard>
   </section>
-</TellipodLayout>
+</ElepodLayout>
 
 <style>
   .phases-section {

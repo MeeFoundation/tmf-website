@@ -2,5 +2,5 @@
 /// <reference types="astro/client" />
 
 interface ImportMetaEnv {
-  readonly TELLIPOD_STANDALONE?: string;
+  readonly ELEPOD_STANDALONE?: string;
 }

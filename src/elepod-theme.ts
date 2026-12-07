@@ -1,11 +1,11 @@
-// Dark-mode artwork lives in src/assets/tellipod/dark/ under the same file name as
+// Dark-mode artwork lives in src/assets/elepod/dark/ under the same file name as
 // the light one. To restyle an asset for dark mode, replace the file there; to add one,
 // drop it in with a matching name and use `themed()` where the light asset is rendered.
-const light = import.meta.glob<ImageMetadata>('./assets/tellipod/*.svg', {
+const light = import.meta.glob<ImageMetadata>('./assets/elepod/*.svg', {
   eager: true,
   import: 'default',
 });
-const dark = import.meta.glob<ImageMetadata>('./assets/tellipod/dark/*.svg', {
+const dark = import.meta.glob<ImageMetadata>('./assets/elepod/dark/*.svg', {
   eager: true,
   import: 'default',
 });

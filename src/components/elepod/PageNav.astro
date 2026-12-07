@@ -1,22 +1,22 @@
 ---
-import {tellipodHome, tellipodPages, type TellipodPageId} from '../../tellipod';
-import {themed} from '../../tellipod-theme';
-import logo from '@assets/tellipod/tellipod-logo.svg';
+import {elepodHome, elepodPages, type ElepodPageId} from '../../elepod';
+import {themed} from '../../elepod-theme';
+import logo from '@assets/elepod/elepod-logo.svg';
 
 export interface Props {
-  current: TellipodPageId;
+  current: ElepodPageId;
 }
 
 const {current} = Astro.props;
 ---
 
 <div class="tp-container tp-strip">
-  <a href={tellipodHome} aria-label="Tellipod home">
-    <img {...themed(logo)} width={logo.width} height={logo.height} alt="Tellipod" />
+  <a href={elepodHome} aria-label="Elepod home">
+    <img {...themed(logo)} width={logo.width} height={logo.height} alt="Elepod" />
   </a>
-  <nav class="tp-strip__pages" aria-label="Tellipod">
+  <nav class="tp-strip__pages" aria-label="Elepod">
     {
-      tellipodPages.map((page, i) => (
+      elepodPages.map((page, i) => (
         <>
           {i > 0 && <span class="tp-strip__sep" aria-hidden="true">·</span>}
           {page.id === current ? (
